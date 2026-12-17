@@ -7,7 +7,7 @@
 В будущем планируем заниматься озвучкой сюжета
 
 # Как скачать
-Скачивайте **_voiclenines1.rar, voiclenines2.rar, announcers.rar и localization.rar_**, они обязательны. Внутри архивов есть инструкция
+Скачивайте **_voicelines1.rar, voicelines2.rar, announcers.rar и localization.rar_**, они обязательны. Внутри архивов есть инструкция
 
 По желанию можете скачать **_music.rar_**, внутри тоже есть инструкция 
 
