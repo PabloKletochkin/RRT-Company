@@ -28,3 +28,9 @@ Q: Как попасть в озвучку?
 
 
 A: Насчёт озвучки обращайтесь @ThatRotting или @Snikce1s в ТГ
+
+
+# Официальный Дискорд сервер и ТГК
+ДС: https://discord.com/invite/qX3WmKeacD
+
+ТГК: https://t.me/rrp_company
