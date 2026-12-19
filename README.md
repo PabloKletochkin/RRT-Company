@@ -1,4 +1,5 @@
-<p align="center"><a href="https://github.com/PabloKletochkin/RRT-Company"><img width="240" height="240" alt="logo" src="https://github.com/user-attachments/assets/05ad4400-471e-498f-872f-8cf3045cb707" />
+<p align="center"><a href="https://github.com/PabloKletochkin/RRT-Company"><img width="240" height="240" alt="ffdsf" src="https://github.com/user-attachments/assets/d506452c-38a7-4012-b363-a0bf5a78b66b" />
+
 
 
 # RRT-Company | Рофлозвучка + Локализация для Limbus Company
