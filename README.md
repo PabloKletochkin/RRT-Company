@@ -1,3 +1,6 @@
+<p align="center"><img width="240" height="240" alt="logo" src="https://github.com/user-attachments/assets/05ad4400-471e-498f-872f-8cf3045cb707" />
+
+
 # RRT-Company | Рофлозвучка + Локализация для Limbus Company
 # О RRT:
 **RRT-Company** - это мод на рофлозвучку и локализацию для Limbus Company, который изначально был обычным рофлом и только для друзей, но этот рофл вырос и стал публичным модом. 
